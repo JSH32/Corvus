@@ -1,4 +1,4 @@
-# OLD VERSION SOURCE, WILL BE UPDATED/PUBLISHED WHEN CORVUS 1.0 IS READY
+# OLD VERSION SOURCE, WILL BE UPDATED/PUBLISHED WHEN [CORVUS 1.0](https://www.linkedin.com/feed/update/urn:li:activity:7533246775374102528/) IS READY
 
 <p align="center">
   <img src="./.github/assets/banner.png" alt="Corvus Logo" width="550"/>
